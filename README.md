@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/ruler1666/leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1024-video-stitching](https://github.com/ruler1666/leetcode/tree/master/1024-video-stitching) |
 | [1029-two-city-scheduling](https://github.com/ruler1666/leetcode/tree/master/1029-two-city-scheduling) |
+| [1090-largest-values-from-labels](https://github.com/ruler1666/leetcode/tree/master/1090-largest-values-from-labels) |
 | [1094-car-pooling](https://github.com/ruler1666/leetcode/tree/master/1094-car-pooling) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/ruler1666/leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1514-path-with-maximum-probability](https://github.com/ruler1666/leetcode/tree/master/1514-path-with-maximum-probability) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/ruler1666/leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1024-video-stitching](https://github.com/ruler1666/leetcode/tree/master/1024-video-stitching) |
 | [1029-two-city-scheduling](https://github.com/ruler1666/leetcode/tree/master/1029-two-city-scheduling) |
+| [1090-largest-values-from-labels](https://github.com/ruler1666/leetcode/tree/master/1090-largest-values-from-labels) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/ruler1666/leetcode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/ruler1666/leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ruler1666/leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [1090-largest-values-from-labels](https://github.com/ruler1666/leetcode/tree/master/1090-largest-values-from-labels) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/ruler1666/leetcode/tree/master/1221-split-a-string-in-balanced-strings) |
 ## Hash Table
 |  |
@@ -164,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0740-delete-and-earn](https://github.com/ruler1666/leetcode/tree/master/0740-delete-and-earn) |
 | [0763-partition-labels](https://github.com/ruler1666/leetcode/tree/master/0763-partition-labels) |
 | [0846-hand-of-straights](https://github.com/ruler1666/leetcode/tree/master/0846-hand-of-straights) |
+| [1090-largest-values-from-labels](https://github.com/ruler1666/leetcode/tree/master/1090-largest-values-from-labels) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ruler1666/leetcode/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 ## Sorting
 |  |
@@ -176,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/ruler1666/leetcode/tree/master/0948-bag-of-tokens) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/ruler1666/leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1029-two-city-scheduling](https://github.com/ruler1666/leetcode/tree/master/1029-two-city-scheduling) |
+| [1090-largest-values-from-labels](https://github.com/ruler1666/leetcode/tree/master/1090-largest-values-from-labels) |
 | [1094-car-pooling](https://github.com/ruler1666/leetcode/tree/master/1094-car-pooling) |
 | [1710-maximum-units-on-a-truck](https://github.com/ruler1666/leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ruler1666/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
